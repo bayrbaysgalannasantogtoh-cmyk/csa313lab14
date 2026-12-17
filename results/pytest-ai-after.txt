@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/w/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/w/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 38 items
+
+tests_ai/test_validators.py::test_email_valid_addresses[user@example.com] PASSED [  2%]
+tests_ai/test_validators.py::test_email_valid_addresses[a@b.co] PASSED   [  5%]
+tests_ai/test_validators.py::test_email_valid_addresses[first.last@mail.example.org] PASSED [  7%]
+tests_ai/test_validators.py::test_email_valid_addresses[x@y.z] PASSED    [ 10%]
+tests_ai/test_validators.py::test_email_requires_at_sign[userexample.com] PASSED [ 13%]
+tests_ai/test_validators.py::test_email_requires_at_sign[plainstring] PASSED [ 15%]
+tests_ai/test_validators.py::test_email_requires_at_sign[] PASSED        [ 18%]
+tests_ai/test_validators.py::test_email_exactly_one_at_sign[a@@b.com] PASSED [ 21%]
+tests_ai/test_validators.py::test_email_exactly_one_at_sign[a@b@c.com] PASSED [ 23%]
+tests_ai/test_validators.py::test_email_exactly_one_at_sign[@@] PASSED   [ 26%]
+tests_ai/test_validators.py::test_email_domain_needs_dot[user@localhost] PASSED [ 28%]
+tests_ai/test_validators.py::test_email_domain_needs_dot[user@example] PASSED [ 31%]
+tests_ai/test_validators.py::test_email_domain_needs_dot[a@b] PASSED     [ 34%]
+tests_ai/test_validators.py::test_email_dot_only_before_at_is_not_enough PASSED [ 36%]
+tests_ai/test_validators.py::test_email_local_part_not_empty[@example.com] PASSED [ 39%]
+tests_ai/test_validators.py::test_email_local_part_not_empty[@b.co] PASSED [ 42%]
+tests_ai/test_validators.py::test_email_test_com_rejected PASSED         [ 44%]
+tests_ai/test_validators.py::test_email_similar_domain_not_rejected PASSED [ 47%]
+tests_ai/test_validators.py::test_email_subdomain_of_test_com_not_rejected PASSED [ 50%]
+tests_ai/test_validators.py::test_email_empty_domain_label_ambiguous PASSED [ 52%]
+tests_ai/test_validators.py::test_email_test_com_uppercase_ambiguous PASSED [ 55%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[] PASSED [ 57%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[a] PASSED [ 60%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[abc123] PASSED [ 63%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[abcde12] PASSED [ 65%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[1234567] PASSED [ 68%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[Ab1!xyz] PASSED [ 71%]
+tests_ai/test_validators.py::test_password_medium_when_one_kind_missing[12345678] PASSED [ 73%]
+tests_ai/test_validators.py::test_password_medium_when_one_kind_missing[abcdefgh] PASSED [ 76%]
+tests_ai/test_validators.py::test_password_medium_when_one_kind_missing[ABCDEFGH] PASSED [ 78%]
+tests_ai/test_validators.py::test_password_medium_when_one_kind_missing[!!!!!!!!] PASSED [ 81%]
+tests_ai/test_validators.py::test_password_medium_when_one_kind_missing[12345678901234] PASSED [ 84%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[abcdefg1] PASSED [ 86%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[Abcdefg1] PASSED [ 89%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[1abcdefg] PASSED [ 92%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[pass1234] PASSED [ 94%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[\u041f\u0430\u0440\u043e\u043b\u044c123] PASSED [ 97%]
+tests_ai/test_validators.py::test_password_boundary_length_7_vs_8 PASSED [100%]
+
+============================== 38 passed in 0.04s ==============================
