@@ -1,0 +1,21 @@
+name,email,age,country,role
+Tomas Wheeler,tomas.wheeler@example.com,34,Canada,admin
+Aiko Tanabe,aiko.tanabe@example.com,28,Japan,editor
+Lena Fischer,lena.fischer@example.com,41,Germany,viewer
+Marek Novak,marek.novak@example.com,52,Czechia,analyst
+Sora Kimura,sora.kimura@example.com,23,Japan,viewer
+Imani Okafor,imani.okafor@example.com,37,Nigeria,editor
+Daniel Brooks,daniel.brooks@example.com,45,United States,admin
+Nurlan Sadykov,nurlan.sadykov@example.com,31,Kazakhstan,analyst
+Elena Rossi,elena.rossi@example.com,29,Italy,editor
+Hye-jin Park,hyejin.park@example.com,26,South Korea,viewer
+Oskar Lindqvist,oskar.lindqvist@example.com,58,Sweden,analyst
+Priya Raman,priya.raman@example.com,33,India,editor
+Camille Laurent,camille.laurent@example.com,39,France,viewer
+Tariq Haddad,tariq.haddad@example.com,47,Jordan,admin
+Sofia Mendes,sofia.mendes@example.com,24,Brazil,viewer
+Jonas Berg,jonas.berg@example.com,61,Norway,analyst
+Mei Lin Chen,meilin.chen@example.com,35,Taiwan,editor
+Andre Dupont,andre.dupont@example.com,19,Belgium,viewer
+Zainab Musa,zainab.musa@example.com,42,Kenya,editor
+Liam O'Connell,liam.oconnell@example.com,50,Ireland,viewer
